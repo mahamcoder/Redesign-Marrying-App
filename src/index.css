@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  --color-primary-bg: #FFF1F2;
+  --color-primary-dashboard-bg: #F9FAFB;
+  --color-primary-text: #0F172A;
+  --color-brand-primary: #E11D48;
+  --color-brand-secondary: #FB7185;
+  --color-brand-accent: #FFF5F5;
+}
+
+@utility glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 32px 0 rgba(225, 29, 72, 0.05);
+}
+
+@utility mesh-gradient {
+  background-image:
+    radial-gradient(at 0% 0%, hsla(350, 100%, 98%, 1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, hsla(353, 100%, 96%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(350, 100%, 98%, 1) 0, transparent 50%);
+}
+
+@utility text-gradient {
+  background: linear-gradient(to right, #E11D48, #F97316);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@utility hover-lift {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+
+  &:hover {
+    transform: translateY(-10px) scale(1.02);
+  }
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/inter.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/inter_Inter-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/inter_Inter-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/inter_Inter-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Add cursor-pointer to all buttons and links globally for robustness */
+button,
+a,
+[role="button"],
+.cursor-pointer {
+  cursor: pointer !important;
+}
